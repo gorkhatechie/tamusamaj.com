@@ -1,0 +1,45 @@
+---
+layout: default
+title: हाम्रोबारे
+permalink: /about/
+page_name: about
+---
+
+<div class="about-us-page section-padding">
+  {% include page-header.html %}
+
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-xs-12 col-md-7 about-text">
+        <p class="hero-text">
+          नेपाल तमु (गुरुङ) विद्यार्थी छोंज धीं सम्पूर्ण गुरुङ विद्यार्थीहरुको छाता संगठन हो र तमु ह्युल छोंज धीं गुरुङ राष्ट्रिय
+          परिषदको एक भातृ विद्यार्थी संगठन हो, जुन वि.स. २०५२ सालमा स्थापना भएको थियो।
+        </p>
+        <p class="normal-text">
+          यस संस्थाको मुख्य उद्देश्य गुरुङहरु को अधिकार र पहिचानको वकालत गर्नु हो। समावेशी, समतामूलक र लोकतान्त्रिक
+          समाज निर्माण गर्नु यसको लक्ष्य हो।
+        </p>
+        <p class="normal-text">
+          यो एक गैर राजनीतिक, गैर नाफामुखी संस्था हो र नेपाल आदिवासी जनजाति विद्यार्थी महासंघको संस्थापक सदस्य पनि हो
+          जुन नेपाल सरकारको नेपाल आदिवासी जनजाती उत्थान राष्ट्रिय प्रतिष्ठान ऐन २०५९ अन्तर्गत सुचिकृत ५९ आदिवासी जनजाती
+          सम्बद्ध विद्यार्थी हरुको राष्ट्रिय स्तर को एक स्वायत्त र एकमात्र प्रतिनिधि छाता संगठन हो।
+        </p>
+      </div>
+      <div class="col-xs-12 col-md-5">
+        <center>
+          <img src="{{ site.image_base_url }}/about-bg.jpg" class="img-fluid rounded" alt="About Nepal Tamu Council of Student" />
+        </center>
+      </div>
+    </div>
+  </div>
+
+  <div class="container team-container mt-5">
+    <h1 class="text-center color-primary">
+      केन्द्रिय कार्यसमिति
+    </h1>
+    <div class="row justify-content-center">
+      {% include team.html team=site.data.team col_classes="col-md-2 col-6" %}
+    </div>
+  </div>
+
+</div>

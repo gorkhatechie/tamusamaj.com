@@ -1,0 +1,60 @@
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm">
+  <div class="container h-100">
+    <a class="navbar-brand d-flex" href="/">
+      <img
+        src="{{ site.image_base_url }}/logo.jpg"
+        alt="UGSA Official"
+        class="brand-img img-fluid rounded-circle"
+      />
+      <p class="d-flex flex-column ms-2">
+        <span class="brand-text">नेपाल तमु (गुरुङ) विद्यार्थी छोंज धीं</span>
+        <span class="brand-text-en">The Council House of Tamu (Gurung) Student Nepal</span>
+      </p>
+    </a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mb-2 mb-lg-0 ml-to-auto">
+        <li class="nav-item {% if page.page_name == 'home' %}active{% endif %}">
+          <a class="nav-link" href="{{ '/' | prepend: site.baseurl }}"
+            >गृहपृष्ठ</a
+          >
+        </li>
+        <li class="nav-item {% if page.page_name == 'about' %}active{% endif %}">
+          <a class="nav-link" href="{{ '/about' | prepend: site.baseurl }}"
+            >हाम्रोबारे</a
+          >
+        </li>
+        <li class="nav-item {% if page.page_name == 'news' %}active{% endif %}">
+          <a class="nav-link" href="{{ '/news' | prepend: site.baseurl }}"
+            >समाचारहरू</a
+          >
+        </li>
+        <li
+          class="nav-item {% if page.page_name == 'videos' %}active{% endif %}"
+        >
+          <a class="nav-link" href="/videos">भिडियोहरू</a>
+        </li>
+        <li
+          class="nav-item {% if page.page_name == 'photos' %}active{% endif %}"
+        >
+          <a class="nav-link" href="/gallery">फोटो ग्यालरी</a>
+        </li>
+        <li
+          class="nav-item {% if page.page_name == 'videos' %}active{% endif %}"
+        >
+          <a class="nav-link" href="/#contact">सम्पर्क</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

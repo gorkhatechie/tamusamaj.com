@@ -1,0 +1,22 @@
+title: Uttari Gorkha Attharasaya Khola Tamu Samaj Kathmandu
+email: rodhitech@gmail.com
+description: >- # this means to ignore newlines until "baseurl:"
+  Website for the Uttari Gorkha Attharasaya Khola Tamau Samaj Kathmandu
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://ugak.org.np" #
+asset_url: /assets
+
+google_analytics:
+
+future: true # Show blog post of future date
+permalink: /news/:title/
+
+sass:
+  style: compressed
+
+# Build settings
+markdown: kramdown
+
+exclude:
+  - .DS_Store
+  - README.md

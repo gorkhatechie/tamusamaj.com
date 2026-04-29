@@ -1,9 +1,9 @@
-title: Uttari Gorkha Attharasaya Khola Tamu Samaj Kathmandu
-email: rodhitech@gmail.com
+title: Tamu Samaj Network
+email: rodhirg@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Website for the Uttari Gorkha Attharasaya Khola Tamau Samaj Kathmandu
+  Website for the network of all Tamau Samaj
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://ugak.org.np" #
+url: "https://tamusamaj.com" #
 asset_url: /assets
 
 google_analytics:
